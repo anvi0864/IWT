@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang=”en”>
+<head>
+    <meta charset=”UTF-8”>
+    <title>CSS Animation Demo</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .card {
+            width: 250px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: lightblue;
+            border: 2px solid navy;
+
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+        }
+
+        button {
+            padding: 12px 20px;
+            background-color: navy;
+            color: white;
+            border: none;
+
+            transition: background-color 0.4s,
+                        transform 0.4s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: translateY(-5px);
+        }
+
+        .rotate-box {
+            width: 100px;
+            height: 100px;
+            margin: 30px auto;
+            background-color: orange;
+
+            transform: rotate(10deg);
+        }
+
+        .animated-box {
+            width: 100px;
+            height: 100px;
+            margin: 30px auto;
+            background-color: purple;
+
+            animation: moveBox 3s infinite alternate;
+        }
+
+        @keyframes moveBox {
+            from {
+                transform: translateX(-50px);
+            }
+
+            to {
+                transform: translateX(50px);
+            }
+        }
+
+        img {
+            width: 150px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: rotate(10deg) scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transform and Animation</h1>
+
+    <div class=”card”>
+        <h2>Product Card</h2>
+        <p>Move the pointer over this card.</p>
+    </div>
+
+    <button type=”button”>Explore More</button>
+
+    <h2>Rotated Box</h2>
+    <div class=”rotate-box”></div>
+
+    <h2>Animated Box</h2>
+    <div class=”animated-box”></div>
+
+    <h2>Animated Image</h2>
+    <img src=”product.jpg” alt=”Product image”>
+
+</body>
+</html>

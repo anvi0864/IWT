@@ -1,0 +1,18 @@
+/* External CSS */
+
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.box {
+    background-color: lightblue;
+    color: darkblue;
+    width: 300px;
+    padding: 20px;
+    margin: 20px auto;
+    border: 2px solid blue;
+    text-align: center;
+    font-size: 20px;
+}

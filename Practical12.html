@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+
+    <style>
+        /* Element selector */
+        body {
+            font-family: Arial, sans-serif;
+            color: darkslategray;
+        }
+
+        /* Class selector */
+        .profile {
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        /* ID selector */
+        #student-name {
+            color: darkblue;
+        }
+
+        /* Attribute selector */
+        input[type="email"] {
+            border: 2px solid green;
+            padding: 5px;
+        }
+
+        /* Combined selector */
+        .profile p {
+            font-size: 16px;
+        }
+
+        /* Specificity demonstration */
+        p {
+            color: gray;
+        }
+
+        .highlight {
+            color: orange;
+        }
+
+        #special {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+        <h1 id="student-name">Student Profile</h1>
+
+        <p>Name: Student Name</p>
+        <p>Course: B.E CSE</p>
+        <p>Semester: First Semester</p>
+
+        <p class="highlight" id="special">
+            Welcome to my profile!
+        </p>
+
+        <h3>Contact Information</h3>
+        <input type="email" placeholder="Enter email">
+    </div>
+
+</body>
+</html> 

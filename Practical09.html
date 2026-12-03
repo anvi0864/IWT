@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to Your Academic Dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#profile">Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section id="home">
+            <h2>Dashboard</h2>
+            <p>Welcome to the College Student Portal.</p>
+            <p>Manage your academic information here.</p>
+            <button type="button">Get Started</button>
+        </section>
+
+        <hr>
+
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <p>Name: Student Name</p>
+            <p>Course: B.Tech Computer Science</p>
+            <p>Semester: First Semester</p>
+            <p>College: ABC College</p>
+        </section>
+
+        <hr>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            <ul>
+                <li>Mathematics</li>
+                <li>Programming in C</li>
+                <li>Introduction to Web Technologies</li>
+                <li>Fundamentals of Computer Science</li>
+            </ul>
+
+            <button type="button">View Courses</button>
+        </section>
+
+        <hr>
+
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+
+            <form>
+                <label for="name">Student Name:</label>
+                <input type="text" id="name"
+                       name="name" placeholder="Enter your name"
+                       required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       name="email" placeholder="Enter your email"
+                       required>
+                <br><br>
+
+                <label for="message">Your Feedback:</label>
+                <br>
+                <textarea id="message" name="message"
+                          rows="4" cols="30"
+                          placeholder="Write your feedback"
+                          required></textarea>
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Reset</button>
+            </form>
+
+            <p>Thank you for visiting our student portal!</p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Contact: info@abccollege.edu</p>
+        <p>&copy; 2026 College Student Portal</p>
+    </footer>
+
+</body>
+</html> 
