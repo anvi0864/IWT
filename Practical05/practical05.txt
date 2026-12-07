@@ -1,0 +1,51 @@
+Experiment No. 5
+Aim:
+Create a college event webpage incorporating images, audio, and video using
+appropriate HTML5 elements and attributes.
+Program:
+Create a file named practical5.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Event</title>
+</head>
+<body>
+
+    <h1>Annual College Fest 2026</h1>
+
+    <h2>Welcome to Our College Fest</h2>
+
+    <p>Join us for an exciting celebration of
+       music, dance, culture, and technology.</p>
+
+    <h2>Event Image</h2>
+    <img src="event.jpg"
+         alt="College Event"
+         width="400"
+         height="250">
+
+    <h2>Event Audio</h2>
+    <audio controls>
+        <source src="music.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <h2>Event Video</h2>
+    <video width="400" height="250" controls>
+        <source src="event.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <h2>Event Details</h2>
+    <p>Date: 20 December 2026</p>
+    <p>Venue: College Auditorium</p>
+
+</body>
+</html>
+
+Output Screenshot:
+
+Outcome:
+Successfully created a multimedia college event webpage using HTML5 image, audio, and video elements.
