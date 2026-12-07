@@ -1,0 +1,83 @@
+Experiment No. 8
+
+Aim: Prepare an online course webpage using suitable tags ,favicon , page title , semantic elements , headings , and basic SEO practices
+Program:
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore B.Tech Computer Science courses offered by our college.">
+
+    <meta name="keywords"
+          content="College, B.Tech, CSE, Computer Science">
+
+    <meta name="author" content="College">
+
+    <title>B.Tech Computer Science - College</title>
+
+    <link rel="icon" href="favicon.ico"
+          type="image/x-icon">
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College of Engineering</h1>
+        <p>Welcome to our Computer Science Department</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#about">About</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome to ABC College</h2>
+            <p>We provide quality technical education
+               and practical learning opportunities.</p>
+        </section>
+
+        <section id="courses">
+            <h2>Courses Offered</h2>
+
+            <article>
+                <h3>B.Tech Computer Science</h3>
+                <p>This course focuses on programming,
+                   software development and technology.</p>
+            </article>
+
+            <article>
+                <h3>B.Tech Electronics</h3>
+                <p>This course focuses on electronics
+                   and communication systems.</p>
+            </article>
+
+        </section>
+
+        <section id="about">
+            <h2>About Our College</h2>
+            <p>Our college provides modern laboratories,
+               experienced faculty and learning facilities.</p>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <p>Email: info@abccollege.edu</p>
+        <p>&copy; 2026 ABC College</p>
+    </footer>
+
+</body>
+</html>
+Output screenshot: 
+Outcome:  Successfully created an online college course webpage using HTML5 meta tags, favicon, title, semantic elements, headings, and basic SEO techniques.
