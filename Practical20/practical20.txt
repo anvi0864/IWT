@@ -1,0 +1,48 @@
+Experiment no.20
+Aim: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+Program: Create a file named experiment20.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>ABC College</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            margin: 20px;
+        }
+
+        h1 {
+            color: navy;
+            text-align: center;
+        }
+
+        .content {
+            background-color: white;
+            padding: 20px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>ABC College</h1>
+
+    <div class="content">
+        <h2>Welcome Students</h2>
+        <p>Welcome to ABC College website.</p>
+        <p>Explore our courses and facilities.</p>
+    </div>
+
+</body>
+</html>
+Output screenshot:
+
+Outcome: A correctly displayed ABC College webpage with a centered heading and a content box. Browser Developer Tools can be used to inspect and debug the webpage.
