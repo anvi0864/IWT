@@ -1,0 +1,84 @@
+Experiment no.21
+Aim: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify
+compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+Program: Create a file named experiment21.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC College Events</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            margin: 0;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .event {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .event img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 600px) {
+            .event {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Events</h1>
+    </header>
+
+    <div class="container">
+
+        <div class="event">
+            <h2>Tech Fest</h2>
+            <img src="event.jpg" alt="College Tech Fest">
+            <p>Date: 25 December 2026</p>
+            <p>Join us for exciting technical events.</p>
+        </div>
+
+        <div class="event">
+            <h2>Cultural Fest</h2>
+            <img src="cultural.jpg" alt="College Cultural Fest">
+            <p>Date: 26 December 2026</p>
+            <p>Enjoy music, dance and cultural performances.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+Output Screenshot: 
+
+Outcome: A responsive webpage displaying two event cards with separate images. On smaller screens, the cards adjust to fit the screen.
