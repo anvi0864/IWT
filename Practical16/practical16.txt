@@ -1,0 +1,86 @@
+Experiment No.16
+Aim: Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+Program:
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        /* Pseudo-class */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        a:visited {
+            color: purple;
+        }
+
+        input:focus {
+            border: 2px solid blue;
+        }
+
+        li:first-child {
+            color: red;
+        }
+
+        /* Pseudo-element */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+
+        p::after {
+            content: " ✓";
+            color: green;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <p>This is a demonstration of CSS pseudo-elements.</p>
+
+    <h2>My Subjects</h2>
+
+    <ul>
+        <li>Mathematics</li>
+        <li>Programming in C</li>
+        <li>Web Technology</li>
+    </ul>
+
+    <a href="https://www.example.com">Visit Website</a>
+
+    <br><br>
+
+    <input type="text" placeholder="Enter your name">
+
+    <br><br>
+
+    <button type="button">Click Me</button>
+
+</body>
+</html>
+Output Screenshot: 
+Outcome:
+Successfully created a webpage demonstrating CSS pseudo-classes and pseudo-elements.
