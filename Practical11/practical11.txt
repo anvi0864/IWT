@@ -1,0 +1,93 @@
+Experiment no.11
+
+Aim: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Program: Create a file named practical11.html .
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Styling Example</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            color: green;
+            text-align: center;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        .highlight {
+            background-color: yellow;
+            padding: 5px;
+        }
+
+        #info {
+            color: purple;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1 style="color: blue; text-align: center;">
+        Welcome to CSS
+    </h1>
+
+    <h2>Introduction to CSS</h2>
+
+    <p>
+        CSS stands for Cascading Style Sheets.
+        It is used to style and design HTML webpages.
+    </p>
+
+    <p class="highlight">
+        This paragraph uses a class selector.
+    </p>
+
+    <p id="info">
+        This paragraph uses an ID selector.
+    </p>
+
+    <div class="box">
+        This section is styled using external CSS.
+    </div>
+
+</body>
+</html>
+
+2. CSS file style.css
+
+/* External CSS */
+
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.box {
+    background-color: lightblue;
+    color: darkblue;
+    width: 300px;
+    padding: 20px;
+    margin: 20px auto;
+    border: 2px solid blue;
+    text-align: center;
+    font-size: 20px;
+}
+Output Screenshot:
+
+Outcome: Successfully created and styled a webpage using inline, internal, and external CSS. Demonstrated CSS selectors, colors, units, typography, and text styling.
