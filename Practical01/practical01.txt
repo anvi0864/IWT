@@ -1,0 +1,22 @@
+Experiment No. 1.
+Aim: To explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+Program:
+1. Client–Server Architecture
+Client–Server Architecture is a communication model in which a client requests services or resources from a server. The client sends a request, and the server processes it and returns a response.
+2. HTTP Request
+An HTTP request is a message sent by the client (browser) to the server to access a webpage or resource.
+3. HTTP Response
+An HTTP response is the message sent by the server to the client. It contains a status code, headers, and sometimes the requested webpage content.
+4. Browser Developer Tools
+Browser Developer Tools are used to inspect HTTP requests and responses. The Network tab helps us observe request methods, status codes, headers, and response information.
+5. Observations
+The following details were observed using the Network tab of Browser Developer Tools:
+•	Multiple HTTP requests were generated when the webpage was refreshed.
+•	The requests were displayed with their names, status codes, types, sizes, and loading times.
+•	The status code 200 indicated successful requests.
+•	The Headers section displayed request and response information.
+
+Result:
+Client–Server Architecture was studied successfully, and HTTP requests and responses were observed using Browser Developer Tools.
+
+Output Screenshot:
